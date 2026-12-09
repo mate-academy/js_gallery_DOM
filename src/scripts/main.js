@@ -3,14 +3,14 @@
 const largeImg = document.getElementById('largeImg');
 const thumbsList = document.getElementById('thumbs');
 
-thumbsList.addEventListener('click', (event) => {
-  const link = event.target.closest('a');
+thumbsList.addEventListener('click', (e) => {
+  const link = e.target.closest('a');
 
   if (!link) {
     return;
   }
 
-  event.preventDefault();
+  e.preventDefault();
 
   largeImg.src = link.href;
   largeImg.alt = link.title;
